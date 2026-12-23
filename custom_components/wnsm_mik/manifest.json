@@ -1,5 +1,5 @@
 {
-    "domain": "wnsm",
+    "domain": "wnsm_mik",
     "name": "WienerNetzeSmartmeter",
     "codeowners": [
         "@DarwinsBuddy"
