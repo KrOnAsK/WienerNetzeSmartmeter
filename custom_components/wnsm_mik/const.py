@@ -1,7 +1,7 @@
 """
     component constants
 """
-DOMAIN = "wnsm"
+DOMAIN = "wnsm_mik"
 
 CONF_ZAEHLPUNKTE = "zaehlpunkte"
 
